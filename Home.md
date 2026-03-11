@@ -83,3 +83,14 @@ nwse-resize
 zoom-in
 
 zoom-out
+
+### CUSTOM SCHWIMMBLE CURSORS
+Be warned, not all work
+
+default-custom
+
+pointer-custom
+
+threat
+
+adoring

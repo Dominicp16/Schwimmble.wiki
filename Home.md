@@ -94,3 +94,16 @@ pointer-custom
 threat
 
 adoring
+
+***
+## other shit
+audios are:
+<audio src=”audio link”>
+Images are:
+<img src="image link">
+Images that look like emojis are:
+<img src="image link"class=”emoji”>           the one that says auto should be the one with the least size, and the one that says 1em should be the one with least size
+
+<img src="image link" width=”auto” height=”heightpx”>
+
+

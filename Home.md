@@ -1,7 +1,7 @@
 # Welcome to the Schwimmble wiki!
 
 ## Emojis are:
-:cool: :eyeroll: :frown: :grin: :hmm: :laugh: :mad: :melting: :mild: :schwimmble: :smile: :tongue: :wink: :yikes: :gooberflab: :devil: :nazi: :hitler: :disgusted: :blank: :no_mouth: :ahh: :glod: :aww: :fork: :fork_you: :gas: :purples: :911: :isis: :haw: :die: :trump: :white: :joel:
+`:cool: :eyeroll: :frown: :grin: :hmm: :laugh: :mad: :melting: :mild: :schwimmble: :smile: :tongue: :wink: :yikes: :gooberflab: :devil: :nazi: :hitler: :disgusted: :blank: :no_mouth: :ahh: :glod: :aww: :fork: :fork_you: :gas: :purples: :911: :isis: :haw: :die: :trump: :white: :joel:`
 
 <img width="155" height="591" alt="Screenshot 2026-03-11 12 55 39 PM" src="https://github.com/user-attachments/assets/62fb1f2e-8f22-4bcf-9a79-e6ae91784d1f" />
 
